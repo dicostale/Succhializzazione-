@@ -1,0 +1,197 @@
+{
+  "main": {
+    "id": "fd4b8a05e6af0c81",
+    "type": "split",
+    "children": [
+      {
+        "id": "7649bfb83254d795",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf6dfe906c9b9112",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Farmacologia/Antipsicotici.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Antipsicotici"
+            }
+          },
+          {
+            "id": "0ca4fae2e7f00688",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Disturbi/Disturbi dello spettro della schizofrenia e altri disturbi psicotici.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Disturbi dello spettro della schizofrenia e altri disturbi psicotici"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9e66d682320591b0",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "b1e8ae87210831e3",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Esplora file"
+        }
+      },
+      {
+        "id": "593fb4d4a9ad242c",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Ricerca"
+        }
+      },
+      {
+        "id": "23000ac2854f8f76",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Etichette"
+        }
+      },
+      {
+        "id": "9f587882d44f31b9",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Tutte le proprietà"
+        }
+      },
+      {
+        "id": "91b5e76fb2c263ce",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Segnalibri"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "45cddd0a6fe88925",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "7385a6daceeb2b98",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Farmacologia/Antipsicotici.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Riferimenti"
+        }
+      },
+      {
+        "id": "4def9cf7c497f386",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Farmacologia/Antipsicotici.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Collegamenti in uscita"
+        }
+      },
+      {
+        "id": "54110cb2ae969c14",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Farmacologia/Antipsicotici.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Struttura"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Apri selettore rapido": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota giornaliera": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false,
+      "bases:Crea nuova Base": false
+    }
+  },
+  "active": "bf6dfe906c9b9112",
+  "lastOpenFiles": [
+    "Disturbi/Disturbi dello spettro della schizofrenia e altri disturbi psicotici.md",
+    "Farmacologia/Antipsicotici.md",
+    "Farmacologia/Antidepressivi.md",
+    "Disturbi/Cluster A.md"
+  ]
+}
