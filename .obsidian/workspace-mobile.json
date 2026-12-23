@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Disturbi/Disturbi dello spettro della schizofrenia e altri disturbi psicotici.md",
+                "file": "Farmacologia/Stabilizzatori dell'umore.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Disturbi dello spettro della schizofrenia e altri disturbi psicotici"
+              "title": "Stabilizzatori dell'umore"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -131,7 +132,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Farmacologia/Antipsicotici.md",
+            "file": "Farmacologia/Stabilizzatori dell'umore.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -187,7 +188,7 @@
       "bases:Crea nuova Base": false
     }
   },
-  "active": "bf6dfe906c9b9112",
+  "active": "0ca4fae2e7f00688",
   "lastOpenFiles": [
     "Disturbi/Disturbi dello spettro della schizofrenia e altri disturbi psicotici.md",
     "Farmacologia/Antipsicotici.md",
